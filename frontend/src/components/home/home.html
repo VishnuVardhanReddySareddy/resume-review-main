@@ -1,0 +1,11 @@
+<div class="file-upload">
+  <h3>Upload a File</h3>
+
+  <input type="file" (change)="onFileSelected($event)" />
+
+  <button 
+    (click)="onUpload()" 
+    [disabled]="!selectedFile">
+    Upload
+  </button>
+</div>

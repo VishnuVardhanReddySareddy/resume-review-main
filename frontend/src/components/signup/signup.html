@@ -1,0 +1,21 @@
+
+<form [formGroup]="formData" (ngSubmit)="onSubmit()">
+<label for="email">Email: </label>
+<input id="email" type="email" name = "email" formControlName ="email" placeholder="Enter your email">
+<br>
+<label for="password">Password: </label>
+<input id="password" type="password" name = "password" formControlName="password" placeholder="Enter your password">
+<br>
+<label for="name">Name: </label>
+<input id="name" type="name" name = "name" formControlName="name" placeholder="Enter your name">
+<br>
+<label for="role">Role: </label>
+<select name="role" formControlName="role">
+  <option value="user">user</option>
+  <option value="expert">expert</option>
+  <option value="admin">admin</option>
+</select>  
+<br>
+<button type="submit">register</button> 
+<p>Already a member? <a routerLink="/login">login</a> here</p>
+</form>
